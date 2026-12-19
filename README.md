@@ -67,9 +67,5 @@ disp(y);
 
 
 ## RESULT:
-Thus, the linear convolution of the given sequences x[n] and h[n] was performed using MATLAB. The output sequence was obtained and verified successfully.
-
-Output:
-
-y[n] = [9, 4.5, 15.8, 5.65, 23.75, 33.45, 3.55, 82, 39.4, 14.8, 4.4, 48.5, 50, 2, -1].
+<img width="1156" height="867" alt="WhatsApp Image 2026-12-19 at 11 11 46 AM" src="https://github.com/user-attachments/assets/96939715-7d0f-4b13-b20b-44b9633e588b" />
 
